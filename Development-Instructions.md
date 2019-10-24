@@ -53,3 +53,17 @@ Create initial database
 ```bash
 $ sqlite3 mydatabase.db
 ```
+
+## Project Configuration 
+
+Once you already downloaded the project, move to the recent cloned directory and install all the necessary dependencies
+
+```bash
+composer install 
+```
+
+Start server in development mode using the cake utilities 
+
+```bash
+$ bin/cake server
+```
