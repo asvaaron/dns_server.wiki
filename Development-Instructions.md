@@ -13,7 +13,7 @@ Then is necessary to install some dependencies for PHP in order to work propertl
 
 
 ```bash
-$ sudo apt-get install php7.2-intl php7.2-mbstring 
+$ sudo apt-get install php7.2-intl php7.2-mbstring php7.2-sqlite
 $ sudo service apache2 restart 
 ```
 
