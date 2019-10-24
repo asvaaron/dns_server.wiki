@@ -62,6 +62,16 @@ Once you already downloaded the project, move to the recent cloned directory and
 composer install 
 ```
 
+
+Make the respective migrations to the database and seed tables
+
+
+```bash
+$ bin/cake migrations migrate
+$ bin/cake migrations seed
+
+```
+
 Start server in development mode using the cake utilities 
 
 ```bash
