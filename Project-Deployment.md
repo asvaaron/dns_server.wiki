@@ -93,6 +93,22 @@ Open this file etc/apache2/sites-available/example.com-le-ssl.conf using you pre
 
 This way Apache is pointing to the project's webroot directory  
 
+
+In this section, you will disable the debug mode in CakePHP. This is crucial because in debug mode the app shows detailed debugging information, which is a security risk. You’ll complete this step after you’ve completed the development of your application.
+
+Open the config/app.php file using your favorite editor:
+
+```bash
+    sudo nano config/app.php
+```
+Near the start of the file there will be a line for the 'debug' mode. Change this to false as per the following:
+config/app.php
+
+```
+'debug' => filter_var(env('DEBUG', false), FILTER_VALIDATE_BOOLEAN),
+```
+
+
 ## References 
 
 
