@@ -24,7 +24,7 @@ Download composer using the Official page instructions
 
 
 ```bash
-  $  php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
+  $ php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
   $ php -r "if (hash_file('sha384', 'composer-setup.php') === 'a5c698ffe4b8e849a443b120cd5ba38043260d5c4023dbf93e1558871f1f07f58274fc6f4c93bcfd858c6bd0775cd8d1') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
   $ php composer-setup.php
   $ php -r "unlink('composer-setup.php');"
@@ -76,4 +76,19 @@ Start server in development mode using the cake utilities
 
 ```bash
 $ bin/cake server
+```
+
+Clean cache
+
+```bash
+$ bin/cake cache clear_all
+```
+
+## Testing 
+
+Add new database used for testing 
+
+
+```bash
+$ sqlite3 test_mydatabase.db
 ```
