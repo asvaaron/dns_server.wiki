@@ -56,7 +56,8 @@ $ sqlite3 mydatabase.db
 
 ## Project Configuration 
 
-Once you already downloaded the project, move to the recent cloned directory and install all the necessary dependencies
+
+Clone the repository inside the /var/www/ directory. Once you already downloaded the project, move to the recent cloned directory and install all the necessary dependencies
 
 ```bash
 composer install 
@@ -73,9 +74,26 @@ $ bin/cake migrations seed
 ```
 
 
+Open Apache global configuration file (apache2.conf) using your text editor, change the AllowOverrride line:
+
+...
+<Directory /var/www/>
+        Options Indexes FollowSymLinks
+        AllowOverride **All**
+        Require all granted
+</Directory>
+...
 
 
+Next, you will need to instruct Apache to point to the webroot directory in the CakePHP project. Apache stores its configuration files in /etc/apache2/sites-available. These files govern how Apache processes web requests.
+Open this file etc/apache2/sites-available/example.com-le-ssl.conf using you preferred command line text editor and set the following lines:
+
+> DocumentRoot /var/www/example.com/html/dns_server/webroot
 
 
+This way Apache is pointing to the project's webroot directory  
 
 ## References 
+
+
+[1]: https://www.digitalocean.com/community/tutorials/how-to-set-up-a-cakephp-application-with-lamp-on-ubuntu-18-04
