@@ -99,7 +99,7 @@ In this section, you will disable the debug mode in CakePHP. This is crucial bec
 Open the config/app.php file using your favorite editor:
 
 ```bash
-    sudo nano config/app.php
+$ sudo nano config/app.php
 ```
 Near the start of the file there will be a line for the 'debug' mode. Change this to false as per the following:
 config/app.php
