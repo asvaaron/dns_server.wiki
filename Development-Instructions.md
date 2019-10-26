@@ -92,3 +92,9 @@ Add new database used for testing
 ```bash
 $ sqlite3 test_mydatabase.db
 ```
+
+Test fixtures and controllers using the phpunit command located inside the vendors directory 
+
+```bash
+  vendor/bin/phpunit 
+```
