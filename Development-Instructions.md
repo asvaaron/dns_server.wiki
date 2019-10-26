@@ -34,7 +34,7 @@ Download composer using the Official page instructions
 
 This project was created using the CakePhp framework
 
-![Cakephp](https://www.google.com/imgres?imgurl=https%3A%2F%2Fcakephp.org%2Fimg%2Ftrademarks%2Flogo-1.jpg&imgrefurl=https%3A%2F%2Fcakephp.org%2Flogos&docid=2ndIyy-rAoq-nM&tbnid=w0JQ5hZLJ_2jEM%3A&vet=10ahUKEwjt3ob-hrnlAhUSmuAKHdeWDWgQMwhNKAcwBw..i&w=750&h=250&client=firefox-b-d&bih=702&biw=1440&q=cake%20php&ved=0ahUKEwjt3ob-hrnlAhUSmuAKHdeWDWgQMwhNKAcwBw&iact=mrc&uact=8)
+![Cakephp](https://upload.wikimedia.org/wikipedia/fr/7/73/Cakephp_logo.png)
 
 Install composer on your machine using the following command 
 
