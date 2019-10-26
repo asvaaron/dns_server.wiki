@@ -1,6 +1,7 @@
 # Initial Configuration
 
-Since using PHP is easier on Linux, this project is developed using Ubuntu 18.04. Already installed LAMP (Linux Apache Mysql PHP) suite using taskel. 
+
+This project is developed using Ubuntu 18.04. Already installed LAMP (Linux Apache Mysql PHP) suite using taskel. 
 
 
 
@@ -31,6 +32,9 @@ Download composer using the Official page instructions
   $ sudo mv composer.phar /usr/local/bin/composer
 ```
 
+This project was created using the CakePhp framework
+
+![Cakephp](https://www.google.com/imgres?imgurl=https%3A%2F%2Fcakephp.org%2Fimg%2Ftrademarks%2Flogo-1.jpg&imgrefurl=https%3A%2F%2Fcakephp.org%2Flogos&docid=2ndIyy-rAoq-nM&tbnid=w0JQ5hZLJ_2jEM%3A&vet=10ahUKEwjt3ob-hrnlAhUSmuAKHdeWDWgQMwhNKAcwBw..i&w=750&h=250&client=firefox-b-d&bih=702&biw=1440&q=cake%20php&ved=0ahUKEwjt3ob-hrnlAhUSmuAKHdeWDWgQMwhNKAcwBw&iact=mrc&uact=8)
 
 Install composer on your machine using the following command 
 
@@ -62,8 +66,14 @@ Once you already downloaded the project, move to the recent cloned directory and
 composer install 
 ```
 
+Copy app.default.php file inside the /config directory. Change parameters appropriately.
 
-Make the respective migrations to the database and seed tables
+```bash
+$ cp app.default.php app.php
+``` 
+
+
+Make migrations to the database and seed tables.
 
 
 ```bash
@@ -72,13 +82,13 @@ $ bin/cake migrations seed
 
 ```
 
-Start server in development mode using the cake utilities 
+Start server in development mode using the cake utilities .
 
 ```bash
 $ bin/cake server
 ```
 
-Clean cache
+Clean cache.
 
 ```bash
 $ bin/cake cache clear_all
@@ -86,14 +96,14 @@ $ bin/cake cache clear_all
 
 ## Testing 
 
-Add new database used for testing 
+Add new database used for testing.
 
 
 ```bash
 $ sqlite3 test_mydatabase.db
 ```
 
-Test fixtures and controllers using the phpunit command located inside the vendors directory 
+Test fixtures and controllers using the _phpunit_ command located inside the vendors directory. 
 
 ```bash
   vendor/bin/phpunit 
