@@ -76,13 +76,13 @@ $ bin/cake migrations seed
 
 Open Apache global configuration file (apache2.conf) using your text editor, change the AllowOverrride line:
 
-...
+```
 <Directory /var/www/>
         Options Indexes FollowSymLinks
         AllowOverride **All**
         Require all granted
 </Directory>
-...
+```
 
 
 Next, you will need to instruct Apache to point to the webroot directory in the CakePHP project. Apache stores its configuration files in /etc/apache2/sites-available. These files govern how Apache processes web requests.
