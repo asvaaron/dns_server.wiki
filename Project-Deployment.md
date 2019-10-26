@@ -96,4 +96,4 @@ This way Apache is pointing to the project's webroot directory
 ## References 
 
 
-[1]: https://www.digitalocean.com/community/tutorials/how-to-set-up-a-cakephp-application-with-lamp-on-ubuntu-18-04
+[Digital Ocean CakePHP configuration](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-cakephp-application-with-lamp-on-ubuntu-18-04)
