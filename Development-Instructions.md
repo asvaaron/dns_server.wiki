@@ -32,10 +32,6 @@ Download composer using the Official page instructions
   $ sudo mv composer.phar /usr/local/bin/composer
 ```
 
-This project was created using the CakePhp framework
-
-![Cakephp](https://upload.wikimedia.org/wikipedia/fr/7/73/Cakephp_logo.png)
-
 Install composer on your machine using the following command 
 
 ```bash 
@@ -51,6 +47,10 @@ Install SQLite using the next command
 
 $ sudo apt-get install sqlite3 libsqlite3-dev 
 ```
+
+This project was created using the CakePhp framework
+
+![Cakephp](https://upload.wikimedia.org/wikipedia/fr/7/73/Cakephp_logo.png)
 
 Create initial database
 
